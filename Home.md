@@ -31,9 +31,12 @@ if(isset($db_config['elas_host']))  {<br/>
 				$response = $client->index($params);<br/>
 ### 4.Sửa dữ liệu trong elasticsearch
 <code>
-	//Sua trong elasticsearch
-	if(isset($db_config['elas_host']))  {
-	$body_contents = $db_slave->query('SELECT bodyhtml, sourcetext, imgposition, copyright, allowed_send, allowed_print, allowed_save, gid FROM ' . NV_PREFIXLANG . '_' . $module_data . '_detail where id=' . $rowcontent['id'])->fetch();
+//Sua trong elasticsearch
+
+	if(isset($db_config['elas_host'])) 
+ {
+$body_contents = $db_slave->query('SELECT bodyhtml, sourcetext, imgposition, copyright, allowed_send, allowed_print,allowed_save, gid FROM ' . NV_PREFIXLANG . '_' . $module_data . '_detail where id=' . $rowcontent['id'])->fetch();
+
         $rowcontent = array_merge($rowcontent, $body_contents);
         $params = array( );
 	$params['index'] = $db_config['elas_index'];
