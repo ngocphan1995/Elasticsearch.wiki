@@ -30,7 +30,9 @@ if(isset($db_config['elas_host']))  {<br/>
 				$params['body'] = $rowcontent;//gán body=body của rowcontent<br/>
 				$response = $client->index($params);<br/>
 ### 4.Sửa dữ liệu trong elasticsearch
+
 //Sua trong elasticsearch
+<code>
 				if(isset($db_config['elas_host']))  {
 				$body_contents = $db_slave->query('SELECT bodyhtml, sourcetext, imgposition, copyright, allowed_send, allowed_print, allowed_save, gid FROM ' . NV_PREFIXLANG . '_' . $module_data . '_detail where id=' . $rowcontent['id'])->fetch();
         		$rowcontent = array_merge($rowcontent, $body_contents);
@@ -42,3 +44,4 @@ if(isset($db_config['elas_host']))  {<br/>
 				$params['body']['doc'] = $rowcontent;//gan body=body cua rowcontent phai để dạng này $params['body']['doc'] nó mới cho update
 				$result_search = $client->update( $params );
 				}
+</code>
