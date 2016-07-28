@@ -1,6 +1,6 @@
 
 <h1>Các lệnh cần chú ý trong tìm kiếm bằng elasticsearch</h1><br/>
-https://github.com/elastic/elasticsearch-php
+ tham khảo tại trang:https://github.com/elastic/elasticsearch-php
 ***
 
 ###  1.Kết nối:
