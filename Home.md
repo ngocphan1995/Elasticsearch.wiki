@@ -232,7 +232,7 @@ if(isset($db_config['elas_host']))  {<br/>
 > from=>($page - 1) * $limit:vị trí phần tử của trang hiện tại
 ### 9.Tìm kiếm tiếng việt không dấu
 Để tìm kiếm tiếng việt không dấu tao lưu các trường dữ liệu trong elasticsearch đều không dấu bằng cách dùng hàm lọc dấu sau:<br/>
-/*convert có dấu thành không dấu*/
+/*convert có dấu thành không dấu*/<br/>
 function convert_vi_to_en($str) {<br/>
         $str = preg_replace("/(à|á|ạ|ả|ã|â|ầ|ấ|ậ|ẩ|ẫ|ă|ằ|ắ|ặ|ẳ|ẵ)/", 'a', $str);<br/>
         $str = preg_replace("/(è|é|ẹ|ẻ|ẽ|ê|ề|ế|ệ|ể|ễ)/", 'e', $str);<br/>
